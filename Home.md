@@ -9,3 +9,5 @@ Main wiki's:
 Extra wiki's:
 
 - [Options](https://github.com/JustWhit3/osmanip/wiki/Options)
+
+Extra code documentation is generated using [*Doxygen*](https://www.doxygen.nl/manual/starting.html) and can be accessed [here](https://justwhit3.github.io/osmanip/).
