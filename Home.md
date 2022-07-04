@@ -1,5 +1,5 @@
 ## Library features
 
-- ANSI escape sequences manipulators
-- Progress bars
-- Terminal graphics
+- [ANSI escape sequences manipulators](https://github.com/JustWhit3/osmanip/wiki/ANSI-escape-sequences-manipulators)
+- [Progress bars](https://github.com/JustWhit3/osmanip/wiki/Progress-bars)
+- [Terminal graphics](https://github.com/JustWhit3/osmanip/wiki/Terminal-graphics)
