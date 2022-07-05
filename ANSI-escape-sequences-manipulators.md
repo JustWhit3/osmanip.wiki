@@ -22,15 +22,15 @@ They are defined into the `col` and `sty` maps and can be accessed by including 
 
 List of available **colors**: black. red, green, orange, blue, purple, cyan, gray, dk gray, lt red, lt green, yellow, lt blue, lt purple, lt cyan, white.
 
-> **NOTE**: "lt" stands for "light" and "dk" stands for dark.
+> **NOTE**: `lt` stands for "light" and `dk` stands for dark.
 
-List of available **background colors**: bg black, bg red, bg green, bg orange, bg cyan, bg purple, bg blue, bg gray, bg dk gray, bg lt red, bg lt green, bg yellow, bg lt blue, bg lt purple, bg ly cyan, bg white.
+List of available **background colors**: `bg black, bg red, bg green, bg orange, bg cyan, bg purple, bg blue, bg gray, bg dk gray, bg lt red, bg lt green, bg yellow, bg lt blue, bg lt purple, bg ly cyan, bg white`.
 
-List of available **bold colors**: bd black, bd red, bd green, bd orange, bd blue, bd purple, bd cyan, bd gray.
+List of available **bold colors**: `bd black, bd red, bd green, bd orange, bd blue, bd purple, bd cyan, bd gray`.
 
-List of available **styles**: bold, faint, italics, underlined, blink, inverse, invisible, crossed, d-underlined.
+List of available **styles**: `bold, faint, italics, underlined, blink, inverse, invisible, crossed, d-underlined`.
 
-List of the available **reset commands**: all, color, bg color, bd color, bd/ft, italics, underlined, blink, inverse, invisible, crossed.
+List of the available **reset commands**: `all, color, bg color, bd color, bd/ft, italics, underlined, blink, inverse, invisible, crossed`.
 
 see next section for more details.
 
@@ -185,16 +185,16 @@ std::cout << osm::feat( osm::tcs, "bell" );
 
 List of the available terminal control sequences:
 
-- bell (bell sound)
-- bksp (backspace)
-- tab
-- lfd (line feed)
-- ffd (form feed)
-- crt (carriage return)
-- hcrs (hide cursor)
-- scrs (show cursor)
+- `bell` (bell sound)
+- `bksp` (backspace)
+- `tab`
+- `lfd` (line feed)
+- `ffd` (form feed)
+- `crt` (carriage return)
+- `hcrs` (hide cursor)
+- `scrs` (show cursor)
 
 List of the available terminal control sequences for clear screen / line:
 
-- csc (clear screen)
-- cln (clear line)
+- `csc` (clear screen)
+- `cln` (clear line)
