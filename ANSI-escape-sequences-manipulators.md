@@ -4,7 +4,7 @@
   - [The `osm::feat` function](#the-osmfeat-function)
   - [The `osm::RGB` function](#the-osmrgb-function)
   - [The `osm::print` function](#the-osmprint-function)
-  - [The `osm::OS_Decorator` class](#osmosdecorator-class)
+  - [The `osm::OS_Decorator` class](#the--osm--os-decorator--class)
 - [Cursor manipulators](#cursor-manipulators)
   - [Cursor navigation](#cursor-navigation)
   - [The `osm::go_to` function](#the-osmgoto-function)
