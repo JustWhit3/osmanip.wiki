@@ -20,6 +20,18 @@ They are defined into the `col` and `sty` maps and can be accessed by including 
 #include <osmanip/manipulators/colsty.hpp>
 ```
 
+List of available **colors**: black. red, green, orange, blue, purple, cyan, gray, dk gray, lt red, lt green, yellow, lt blue, lt purple, lt cyan, white.
+
+> **NOTE**: "lt" stands for "light" and "dk" stands for dark.
+
+List of available **background colors**: bg black, bg red, bg green, bg orange, bg cyan, bg purple, bg blue, bg gray, bg dk gray, bg lt red, bg lt green, bg yellow, bg lt blue, bg lt purple, bg ly cyan, bg white.
+
+List of available **bold colors**: bd black, bd red, bd green, bd orange, bd blue, bd purple, bd cyan, bd gray.
+
+List of available **styles**: bold, faint, italics, underlined, blink, inverse, invisible, crossed, d-underlined.
+
+List of the available **reset commands**: all, color, bg color, bd color, bd/ft, italics, underlined, blink, inverse, invisible, crossed.
+
 see next section for more details.
 
 A list of all the supported color / style features (part of the output of the [*examples/manipulators.cpp*](https://github.com/JustWhit3/osmanip/blob/main/examples/manipulators.cpp) program) is the following:
@@ -53,10 +65,6 @@ std::cout << osm::feat( osm::sty, "underlined" ) << osm::feat( osm::col, "red" )
 ```
 
 This will underline and color the output stream in red until the `osm::reset( "all" )` function is met again, in order to reset all the output stream color / style.
-
-List of available colors [here](https://github.com/JustWhit3/osmanip/blob/main/src/manipulators/colsty.cpp#:~:text=const%20std%3A%3Amap%20%3Cstd%3A%3Astring%2C%20std%3A%3Astring%3E%20col).
-List of available styles [here](https://github.com/JustWhit3/osmanip/blob/main/src/manipulators/colsty.cpp#:~:text=const%20std%3A%3Amap%20%3Cstd%3A%3Astring%2C%20std%3A%3Astring%3E%20sty).
-List of the reset commands [here](https://github.com/JustWhit3/osmanip/blob/main/src/manipulators/colsty.cpp#:~:text=const%20std%3A%3Amap%20%3Cstd%3A%3Astring%2C%20std%3A%3Astring%3E%20rst).
 
 ### The `osm::RGB` function
 
@@ -175,5 +183,18 @@ For example, to output a bell sound from your computer:
 std::cout << osm::feat( osm::tcs, "bell" );
 ```
 
-List of the available terminal control sequences [here](https://github.com/JustWhit3/osmanip/blob/main/src/manipulators/cursor.cpp#:~:text=//-,tcs,-//%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D) page.
-List of the clear line / screen terminal control sequences [here](https://github.com/JustWhit3/osmanip/blob/main/src/manipulators/cursor.cpp#:~:text=//-,tcsc,-//%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D).
+List of the available terminal control sequences:
+
+- bell (bell sound)
+- bksp (backspace)
+- tab
+- lfd (line feed)
+- ffd (form feed)
+- crt (carriage return)
+- hcrs (hide cursor)
+- scrs (show cursor)
+
+List of the available terminal control sequences for clear screen / line:
+
+- csc (clear screen)
+- cln (clear line)
