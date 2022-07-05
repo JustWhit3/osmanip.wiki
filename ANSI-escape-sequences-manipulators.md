@@ -10,7 +10,7 @@
   - [The `osm::go_to` function](#the-osmgoto-function)
   - [Terminal control sequences](#terminal-control-sequences)
 
-## Colors and styles manipulation
+## Colors and styles manipulators
 
 Can be used to change the color / style of the output-stream of a program.
 
