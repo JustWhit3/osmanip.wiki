@@ -137,6 +137,12 @@ It is possible to add more than one styles together:
 my_shell.setStyle( "bold underlined", std::cout )
 ```
 
+To remove only one of the styles:
+
+```c++
+my_shell.removeStyle( "underlined", std::cout )
+```
+
 ## Cursor manipulators
 
 Can be used to manipulate the cursor position in the terminal
