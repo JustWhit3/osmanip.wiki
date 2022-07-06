@@ -115,13 +115,13 @@ osm::OS_Decorator my_shell;
 my_shell.setColor( "green", std::cout );
 my_shell.setStyle( "underlined", std::cout );
 
-std::cout << "The stdout stream has been changed using the OS_Decorator class!" << "\n";
+my_shell( std::cout ) << "The stdout stream has been changed using the OS_Decorator class!" << "\n";
 
 // Change std::cerr predefined style
 my_shell.setColor( "red", std::cerr );
 my_shell.setStyle( "bold", std::cerr );
 
-std::cerr << "The stderr stream has been changed using the OS_Decorator class!" << "\n";
+my_shell( std::cerr ) << "The stderr stream has been changed using the OS_Decorator class!" << "\n";
 ```
 
 Changes can be reset when you want:
