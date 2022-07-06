@@ -131,6 +131,12 @@ Changes can be reset when you want:
 my_shell.resetColor( "color", std::cout )
 ```
 
+It is possible to add more than one styles together:
+
+```c++
+my_shell.setStyle( "bold underlined", std::cout )
+```
+
 ## Cursor manipulators
 
 Can be used to manipulate the cursor position in the terminal
