@@ -53,18 +53,18 @@ Can be accessed with:
 To change the color of the output stream of a program:
 
 ```c++
-std::cout << osm::feat( osm::col, "red" ) << "This stream is red!" << osm::reset( "color" );
+std::cout << osm::feat( osm::col, "red" ) << "This stream is red!" << osm::feat( osm::rst, "color" );
 ```
 
-This will color the output stream in red until the `osm::reset( "color" )` function is met again, in order to reset the output stream color.
+This will color the output stream in red until the `osm::feat( osm::rst, "color" )` function is met again, in order to reset the output stream color.
 
 You can also print mixed color and style strings:
 
 ```c++
-std::cout << osm::feat( osm::sty, "underlined" ) << osm::feat( osm::col, "red" ) << "This is an underlined red string." << osm::reset( "all" );
+std::cout << osm::feat( osm::sty, "underlined" ) << osm::feat( osm::col, "red" ) << "This is an underlined red string." << osm::feat( osm::rst, "all" );
 ```
 
-This will underline and color the output stream in red until the `osm::reset( "all" )` function is met again, in order to reset all the output stream color / style.
+This will underline and color the output stream in red until the `osm::feat( osm::rst, "all" )` function is met again, in order to reset all the output stream color / style.
 
 ### The `osm::RGB` function
 
@@ -78,7 +78,7 @@ It is possible to access a wider variety of colors by directly using the `osm::R
 
 ```c++
 std::string DeepPink = osm::RGB( 255, 20, 147 );
-std::cout << DeepPink << "This stream is deep pink!" << osm::reset( "color" );
+std::cout << DeepPink << "This stream is deep pink!" << osm::feat( osm::rst, "color" );
 ```
 
 ### The `osm::print` function
