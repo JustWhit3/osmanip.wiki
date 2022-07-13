@@ -3,8 +3,7 @@
 - [Colors and styles manipulators](#colors-and-styles-manipulators)
   - [The `osm::feat` function](#the-osmfeat-function)
   - [The `osm::RGB` function](#the-osmrgb-function)
-  - [The `osm::print` function](#the-osmprint-function)
-  - [The `osm::OS_Decorator` class](#the--osm--os-decorator--class)
+  - [The `osm::Decorator` class](#the--osm--decorator--class)
 - [Cursor manipulators](#cursor-manipulators)
   - [Cursor navigation](#cursor-navigation)
   - [The `osm::go_to` function](#the-osmgoto-function)
@@ -80,23 +79,7 @@ It is possible to access a wider variety of colors by directly using the `osm::R
 std::string DeepPink = osm::RGB( 255, 20, 147 );
 std::cout << DeepPink << "This stream is deep pink!" << osm::feat( osm::rst, "color" );
 ```
-
-### The `osm::print` function
-
-Can be accessed with:
-
-```c++
-#include <osmanip/manipulators/printer.hpp>
-```
-
-The [`osm::print`](https://github.com/JustWhit3/osmanip/blob/main/include/manipulators/printer.hpp#:~:text=template%20%3Ctypename,bold%22%20) function is used to print one or more strings (or other type of objects) in the output stream, specifying also the stream you want to write into. It is inspired by the Python `print` function.
-
-```c++
-#include <osmanip/manipulators/printer.hpp>
-osm::print( std::cout, "This is the ", "\"print\" ", "function for the normal output stream! ", 100, "% working!" );
-```
-
-### The `osm::OS_Decorator` class
+### The `osm::Decorator` class
 
 Can be accessed with:
 
@@ -109,19 +92,19 @@ This class is used to set the style of a given stream. It can be used at the beg
 Example usage:
 
 ```c++
-osm::OS_Decorator my_shell;
+osm::Decorator my_shell;
 
 // Change std::cout predefined style
 my_shell.setColor( "green", std::cout );
 my_shell.setStyle( "underlined", std::cout );
 
-my_shell( std::cout ) << "The stdout stream has been changed using the OS_Decorator class!" << "\n";
+my_shell( std::cout ) << "The stdout stream has been changed using the Decorator class!" << "\n";
 
 // Change std::cerr predefined style
 my_shell.setColor( "red", std::cerr );
 my_shell.setStyle( "bold", std::cerr );
 
-my_shell( std::cerr ) << "The stderr stream has been changed using the OS_Decorator class!" << "\n";
+my_shell( std::cerr ) << "The stderr stream has been changed using the Decorator class!" << "\n";
 ```
 
 Changes can be reset when you want:
