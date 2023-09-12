@@ -6,7 +6,7 @@
 - [Full progress bar](#full-progress-bar)
 - [Multi progress bars](#multi-progress-bars)
 - [Progress spinner](#progress-spinner)
-
+- [Output redirection](#output-redirection)
 ## Introduction
 
 From release [2.0.0](https://github.com/JustWhit3/osmanip/releases/tag/v2.0.0) of the library, also progress bars have been introduced.
@@ -263,3 +263,36 @@ spinner.setStyle( "spinner", "|/_\\" );
 ```
 
 <img src="https://github.com/JustWhit3/osmanip/blob/main/img/spinner_2.gif" width="550">
+
+## Output redirection
+
+To perform output redirection when using progress bars:
+
+```C++
+#include <iostream>
+#include <osmanip/progressbar/progress_bar.hpp>
+#include <osmanip/redirection/output_redirector.hpp>
+  
+osm::OutputRedirector redirector( "output.txt" );
+
+std::cout << "I am printing to the console!\n";
+
+// Redirect output to the file
+redirector.begin();
+
+std::cout << "Now I am printing to a file!\n";
+
+osm::ProgressBar<int> my_bar;
+// ...
+
+for( int i = my_bar.getMin(); i < my_bar.getMax(); i++ )
+{
+  // Flush the buffer at the start of each loop
+  redirector.flush();
+
+  my_bar.update( i );
+}
+
+// Return output to the console
+redirector.end();
+```
